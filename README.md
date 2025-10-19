@@ -1,4 +1,4 @@
-# CHEM-R: LEARNING TO REASON AS A CHEMIST
+# Chem-R: Learning to Reason as a Chemist
 
 ### Overview
 Chem-R is a general-purpose large model that achieves expert-level chemical reasoning via a three-stage training framework, outperforming existing language and chemistry foundation models on molecular- and reaction-level tasks. This repository contains the **Phase 3 (Multi-task GRPO)** code of Chem-R.
